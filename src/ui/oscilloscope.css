@@ -1,0 +1,61 @@
+.cm-oscilloscope { display: flex; flex-direction: column; height: 100%; min-height: 170px; color: var(--text); background: var(--surface); }
+.cm-scope-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 5px; padding: 5px 9px; min-height: 39px; border-bottom: 1px solid var(--border); overflow-x: auto; }
+.cm-scope-toolbar .cm-button { height: 27px; font-size: 10px; }
+.cm-scope-add { color: var(--accent); background: var(--accent-soft); }
+.cm-scope-inline { display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; font-size: 10px; color: var(--muted); }
+.cm-oscilloscope input:not([type="checkbox"]):not([type="color"]), .cm-oscilloscope select { min-width: 0; border: 1px solid var(--border); border-radius: 4px; color: var(--text); background: var(--panel); height: 25px; padding: 2px 5px; font-size: 10px; }
+.cm-scope-inline input { width: 88px; }
+.cm-scope-check { display: inline-flex; gap: 4px; align-items: center; white-space: nowrap; font-size: 10px; color: var(--muted); }
+.cm-oscilloscope input[type="checkbox"] { accent-color: var(--accent); margin: 0; width: 12px; height: 12px; }
+.cm-scope-body { display: flex; flex: 1; min-height: 0; }
+.cm-scope-manager { flex: 0 0 260px; min-width: 230px; max-width: 35%; overflow: auto; border-right: 1px solid var(--border); background: var(--panel); padding: 7px; }
+.cm-scope-channel { border: 1px solid var(--border); border-left: 3px solid; border-radius: 5px; padding: 4px 6px 6px; margin-bottom: 7px; background: var(--surface); }
+.cm-scope-channel-title { display: flex; align-items: center; gap: 5px; }
+.cm-scope-channel-title .cm-scope-name { width: 100%; flex: 1; border-color: transparent !important; background: transparent !important; font-weight: 650; }
+.cm-scope-name-field { flex: 1; min-width: 0; }
+.cm-scope-input-error { display: block; color: var(--muted); font-size: 9px; padding: 3px; }
+.cm-scope-channel-title input[type="color"] { padding: 0; width: 17px; height: 19px; border: 0; background: transparent; cursor: pointer; }
+.cm-scope-channel-title .cm-button { width: 22px; height: 24px; padding: 0; font-size: 17px; }
+.cm-scope-channel-scales { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; margin: 3px 0 5px; }
+.cm-scope-channel-scales label { min-width: 0; display: flex; flex-direction: column; gap: 3px; color: var(--muted); font-size: 9px; }
+.cm-scope-channel-scales input, .cm-scope-channel-scales select { width: 100%; }
+.cm-scope-probe { display: flex; align-items: center; gap: 4px; margin-top: 3px; }
+.cm-scope-probe select { flex: 1; width: 80px; }
+.cm-scope-probe .cm-button { padding: 0; width: 23px; height: 23px; font-size: 14px; }
+.cm-scope-probe-positive .cm-button:first-child { color: #fff; background: #ba353e; border: 1px solid #eb7e84; }
+.cm-scope-probe-negative .cm-button:first-child { color: #fff; background: #14191f; border: 1px solid #6f7c8c; }
+.cm-scope-probe .cm-button[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cm-scope-channel-status { display: block; font-size: 9px; color: var(--muted); margin: 6px 0 0 2px; }
+.cm-scope-note { margin: 8px 5px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.cm-scope-display { min-width: 0; flex: 1; overflow: auto; display: flex; flex-direction: column; background: #101720; }
+.cm-scope-plot-wrap { position: relative; flex: 1 0 130px; min-height: 130px; }
+.cm-scope-plot { width: 100%; height: 100%; min-height: 130px; display: block; touch-action: none; cursor: crosshair; }
+.cm-scope-grid { stroke: #273444; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.cm-scope-grid.is-axis { stroke: #526276; stroke-dasharray: 3 3; }
+.cm-scope-axis-text { fill: #9aaabe; font-family: ui-monospace, monospace; font-size: 10px; }
+.cm-scope-hover { stroke: #b5c3d7; opacity: .5; stroke-dasharray: 2 4; pointer-events: none; vector-effect: non-scaling-stroke; }
+.cm-scope-cursor { stroke: #e4d0f6; stroke-width: 3; opacity: .9; cursor: ew-resize; vector-effect: non-scaling-stroke; }
+.cm-scope-cursor-label { fill: #e4d0f6; font-size: 12px; pointer-events: none; }
+.cm-scope-blank { position: absolute; inset: 12px 20px 30px 46px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; text-align: center; pointer-events: none; background: #101720bf; color: #a6b4c6; font-size: 11px; }
+.cm-scope-blank strong { color: #d1dbe9; font-size: 12px; font-weight: 550; }
+.cm-scope-blank span { max-width: 400px; line-height: 1.6; }
+.cm-scope-readout { display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 7px 18px; padding: 6px 11px; background: #141e2a; border-top: 1px solid #273444; color: #a9b8cb; font-size: 10px; font-family: ui-monospace, monospace; }
+.cm-scope-readout { max-height: 90px; overflow: auto; }
+.cm-scope-legend-item { display: inline-flex; align-items: center; gap: 5px; }
+.cm-scope-legend-item i { display: inline-block; width: 15px; border-top-width: 2px; border-top-color: currentColor; }
+.cm-scope-warning { flex: 0 0 auto; margin: 0; padding: 5px 10px; background: #3d321a; color: #f0d597; font-size: 10px; }
+.cm-scope-cursor-controls { flex: 0 0 auto; display: flex; align-items: center; flex-wrap: wrap; gap: 5px 13px; padding: 6px 10px; border-top: 1px solid #273444; background: var(--panel); color: var(--muted); font-size: 10px; }
+.cm-scope-cursor-controls > label { display: inline-flex; gap: 5px; align-items: center; }
+.cm-scope-cursor-controls { max-height: 110px; overflow: auto; }
+.cm-scope-cursor-controls input { width: 90px; }
+.cm-scope-cursor-controls .cm-button { width: 24px; height: 24px; padding: 0; }
+.cm-scope-cursor-controls .cm-button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.cm-scope-measurements { flex: 0 0 auto; padding: 9px 12px; background: var(--surface); color: var(--text); overflow: auto; border-top: 1px solid var(--border); font-size: 10px; }
+.cm-scope-measurements > label { display: flex; gap: 8px; align-items: center; font-weight: 550; }
+.cm-scope-measurements p { color: var(--muted); font-size: 9px; }
+.cm-scope-measurements table { border-collapse: collapse; text-align: right; width: 100%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cm-scope-measurements th, .cm-scope-measurements td { padding: 6px 9px; border-bottom: 1px solid var(--border); }
+.cm-scope-measurements thead th { color: var(--muted); font-weight: 500; }
+.cm-scope-measurements th:first-child { text-align: left; }
+.cm-scope-measurements small { display: block; font-size: 8px; margin-top: 3px; color: var(--muted); font-weight: 400; }
+@media (max-width: 800px) { .cm-scope-manager { flex-basis: 230px; max-width: 42%; } .cm-scope-channel-scales { grid-template-columns: 1fr 1fr; } .cm-scope-style-label { grid-column: 1 / -1; } .cm-scope-plot-wrap { min-width: 330px; } }

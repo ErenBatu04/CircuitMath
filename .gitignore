@@ -1,0 +1,41 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.vite/
+
+# Logs, temp and backup files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local tooling (personal, machine-specific)
+.local/
+graphify-out/
+.claude/settings.local.json
+.claude/worktrees/
+.codex/*.local.*
+
+# Local project backups
+*_phase*/
+CircuitMath_*/

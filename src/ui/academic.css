@@ -1,0 +1,20 @@
+.cm-academic { padding: 14px 20px; color: var(--text); font-size: 12px; line-height: 1.65; }
+.cm-academic-toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+.cm-academic input,.cm-academic select { border:1px solid var(--border); border-radius:5px; background:var(--surface); color:var(--text); padding:5px; max-width:100%; }
+.cm-academic details { border:1px solid var(--border); border-radius:7px; padding:10px 14px; margin:9px 0; background:var(--surface); }
+.cm-academic summary { cursor:pointer; font-weight:650; }
+.cm-academic h3 { font-size:13px; margin:10px 0; }
+.cm-academic p { color:var(--muted); margin:7px 0; }
+.cm-academic table { border-collapse:collapse; font-variant-numeric:tabular-nums; }
+.cm-academic td,.cm-academic th { padding:5px 9px; border-bottom:1px solid var(--border); text-align:left; white-space:nowrap; }
+.cm-academic pre,.cm-equation { white-space:pre-wrap; overflow-wrap:anywhere; font-family:Cambria,'Times New Roman',serif; font-size:14px; padding:9px; background:var(--panel); border-radius:5px; }
+.cm-academic .cm-matrix { overflow:auto; max-height:380px; padding:12px; }
+.cm-academic math { font-family:'Cambria Math',serif; font-size:15px; margin:7px 0; }
+.cm-academic .cm-source-code { max-height:440px; overflow:auto; white-space:pre; overflow-wrap:normal; font-family:ui-monospace,Consolas,monospace; font-size:11px; background:var(--panel); }
+.cm-line-number { display:inline-block; width:45px; color:var(--faint); user-select:none; text-align:right; margin-right:18px; }
+.cm-code-keyword { color:#8b4bd4; }.cm-code-string { color:#247848; }.cm-code-comment { color:var(--muted); }
+[data-theme="dark"] .cm-code-keyword { color:#c69aff; }[data-theme="dark"] .cm-code-string { color:#8bd6a9; }
+.cm-academic button { margin:2px 4px 2px 0; }.cm-academic-section { overflow:auto; }.cm-academic [role="alert"] { color:var(--danger,#b94747); }
+.cm-academic-header,.cm-academic-actions { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.cm-academic-grid { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+.cm-academic-matrix { min-width:0; max-width:100%; }.cm-academic-equation { margin:12px 0; }
